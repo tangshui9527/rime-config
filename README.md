@@ -4,8 +4,6 @@ A clean English-only RIME input method — **no Chinese, no switching headaches*
 
 ## Why
 
-Most Chinese input methods (搜狗、百度、微信输入法) bundle English as an afterthought. RIME lets you strip out Chinese entirely and build a lean, fast English input engine with one thing done right: **word prediction**.
-
 Type a few letters → get word suggestions → press Tab/number to complete. No spell-check popup, no AI assistant bloating your RAM. Just a lightweight local dictionary doing what it does best.
 
 ## What It Does
