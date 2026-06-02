@@ -1,0 +1,6 @@
+patch:
+  style/horizontal: true
+  style/font_point: 14
+  style/alpha: 0.95
+  style/color_scheme: google
+  style/inline_preedit: true

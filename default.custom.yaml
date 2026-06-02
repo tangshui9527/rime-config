@@ -1,0 +1,13 @@
+patch:
+  schema_list:
+    - schema: easy_en
+  menu/page_size: 8
+  ascii_composer/switch_key:
+    Caps_Lock: commit_code
+    Shift_L: commit_code
+    Shift_R: clear
+    Control_L: noop
+    Control_R: noop
+    Shift_Space: noop
+  key_binder/import_preset: default
+  recognizer/patterns/uppercase: ""
